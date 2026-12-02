@@ -1,0 +1,46 @@
+# ===== Environment =====
+.env
+.env.*
+!.env.example
+
+# ===== Node.js / Backend =====
+node_modules/
+backend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Flutter / Frontend =====
+frontend/mobile/.dart_tool/
+frontend/mobile/build/
+frontend/mobile/.flutter-plugins
+frontend/mobile/.flutter-plugins-dependencies
+frontend/mobile/.packages
+frontend/mobile/.pub-cache/
+frontend/mobile/.pub/
+frontend/mobile/ios/Flutter/ephemeral/
+frontend/mobile/android/.gradle/
+frontend/mobile/android/local.properties
+frontend/mobile/windows/flutter/ephemeral/
+frontend/mobile/macos/Flutter/ephemeral/
+frontend/mobile/linux/flutter/ephemeral/
+frontend/mobile/coverage/
+
+# ===== IDE / Editor =====
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs / Lainnya =====
+*.log
+*.tmp
